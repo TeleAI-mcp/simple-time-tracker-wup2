@@ -1,2 +1,3 @@
-# simple-time-tracker-wup2
-Automated issue comment bot repository
+# Simple Time Tracker Wup2
+
+Automated issue comment bot repository.
